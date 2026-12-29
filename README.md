@@ -1,6 +1,6 @@
 # US & Canada Mobile Carrier & MVNO Registry
 
-Open, machine-readable reference dataset of **37 US** and **20 Canadian** mobile network operators (MNOs), carrier-owned flanker brands, cable MVNOs, and independent MVNOs.
+Open, machine-readable reference dataset of **37 US** and **20 Canadian** mobile network operators (MNOs), carrier-owned flanker brands, cable MVNOs, and independent MVNOs, including verified **FCC Form 499 Filer IDs, FRNs, and legal entities** for all 37 US carriers.
 
 Maintained by **[CellularIndex](https://cellularindex.com)** (last updated `2026-12-29`).
 
@@ -28,58 +28,75 @@ For live plan pricing, multi-line discounts, hotspot caps, throttle speeds, and 
 | `category` | Operator classification label |
 | `host_network` | Underlying nationwide or regional wireless host network(s) |
 | `priority_tiers` | Network priority or speed tiers observed across the carrier's current plan lineup |
+| `fcc_499_filer_id` | 6-digit USAC / FCC Form 499 Filer ID (US carriers only; `null` for Canada) |
+| `fcc_frn` | 10-digit FCC Registration Number (US carriers only; `null` for Canada) |
+| `legal_entity` | Registered legal entity name from the FCC Form 499 Filer Database (US carriers only) |
+| `fcc_499_url` | Direct link to the official FCC Form 499 Filer record (`apps.fcc.gov/cgb/form499/499detail.cfm`) |
 | `official_plans_url` | Official carrier plans landing page |
 | `cellularindex_url` | Live CellularIndex plan comparison page |
 
 ---
 
+## Notable Shared FCC Form 499 Parent Filings (US)
+
+Several consumer brands share a single underlying FCC Form 499 legal entity:
+
+| Legal Entity | Form 499 ID | FRN | Retail Brands Covered |
+| :--- | :---: | :---: | :--- |
+| **AT&T Enterprises, LLC** | [`806172`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=806172) | `0005937974` | AT&T Wireless, AT&T Prepaid, Cricket Wireless |
+| **T-Mobile USA, Inc.** | [`822060`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822060) | `0006945950` | T-Mobile, T-Mobile Prepaid, Metro by T-Mobile *(Mint `833246` and Ultra `829369` retain separate filings)* |
+| **VERIZON VALUE, INC.** | [`822144`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822144) | `0006855639` | Tracfone Wireless, Total Wireless, Straight Talk Wireless, Simple Mobile *(Visible `832850` files separately)* |
+| **Puretalk Holdings, LLC** | [`828716`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=828716) | `0020735312` | PureTalk, H2O Wireless |
+
+---
+
 ## United States Carriers & MVNOs (37)
 
-| Carrier | Ownership / Parent | Host Network | Observed Priority / Speed Tiers | Live Plans |
-| :--- | :--- | :--- | :--- | :--- |
-| **AirVoice Wireless** | Independent MVNO | AT&T 5G / LTE | Standard Lane | [Compare](https://cellularindex.com/carriers/airvoice) |
-| **Appalachian Wireless** | Regional Facilities-Based MNO | Appalachian 5G / LRA | Economy Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/appalachian) |
-| **AT&T Prepaid** | Facilities-Based MNO (Direct) | AT&T 5G / 5G+ | Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/attprepaid) |
-| **AT&T Wireless** | Facilities-Based MNO (Direct) | AT&T 5G+ | Express Lane, Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/att) |
-| **Boost Mobile** | EchoStar (Hybrid MNO / MVNO) | Hybrid MNO (AT&T / T-Mobile) | Standard Lane | [Compare](https://cellularindex.com/carriers/boost) |
-| **C Spire** | Regional Facilities-Based MNO | C Spire 5G / Roaming | Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/cspire) |
-| **C Spire Prepaid** | Regional Facilities-Based MNO | C Spire 5G Native + Roaming | UNL | [Compare](https://cellularindex.com/carriers/cspireprepaid) |
-| **Consumer Cellular** | Independent MVNO | AT&T 5G / LTE | Standard Lane | [Compare](https://cellularindex.com/carriers/consumercellular) |
-| **Cricket Wireless** | Wholly Owned by AT&T | AT&T 5G / 5G+ | Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/cricket) |
-| **Gen Mobile** | Independent MVNO | T-Mobile 5G / LTE | Unstated / Standard | [Compare](https://cellularindex.com/carriers/genmobile) |
-| **Google Fi Wireless** | Google (Independent MVNO) | T-Mobile 5G UC | Priority Lane | [Compare](https://cellularindex.com/carriers/googlefi) |
-| **H2O Wireless** | Independent MVNO | AT&T 5G / 5G+ | Unstated / Standard | [Compare](https://cellularindex.com/carriers/h2owireless) |
-| **Helium Mobile** | Independent MVNO | T-Mobile 5G / LTE | Standard Lane | [Compare](https://cellularindex.com/carriers/helium) |
-| **Lyca Mobile** | Independent MVNO | T-Mobile 5G / LTE | Standard Lane | [Compare](https://cellularindex.com/carriers/lycamobile) |
-| **Metro by T-Mobile** | Wholly Owned by T-Mobile | T-Mobile 5G UC | Standard Lane | [Compare](https://cellularindex.com/carriers/metro) |
-| **Mint Mobile** | Wholly Owned by T-Mobile | T-Mobile 5G UC | Standard Lane | [Compare](https://cellularindex.com/carriers/mint) |
-| **MobileX** | Independent MVNO | Verizon 5G / 5G UWB | Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/mobilex) |
-| **Optimum Mobile** | Altice USA (Cable MVNO) | T-Mobile 5G | Standard Lane | [Compare](https://cellularindex.com/carriers/optimum) |
-| **PureTalk** | Independent MVNO | AT&T 5G / 5G+ | Standard Lane | [Compare](https://cellularindex.com/carriers/puretalk) |
-| **Red Pocket Mobile** | Independent MVNO | Multi-Network (VZW / ATT / TMO) | Standard Lane | [Compare](https://cellularindex.com/carriers/redpocket) |
-| **Simple Mobile** | Wholly Owned by Verizon | Verizon 5G UWB | Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/simplemobile) |
-| **Spectrum Mobile** | Charter Communications (Cable MVNO) | Verizon 5G UWB | Express Lane, Priority Lane | [Compare](https://cellularindex.com/carriers/spectrum) |
-| **Straight Talk Wireless** | Wholly Owned by Verizon | Verizon 5G UWB | Express Lane, Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/straighttalk) |
-| **T-Mobile** | Facilities-Based MNO (Direct) | T-Mobile 5G UC | Express Lane (Uncapped), Priority Lane (50GB) | [Compare](https://cellularindex.com/carriers/tmobile) |
-| **T-Mobile Prepaid** | Facilities-Based MNO (Direct) | T-Mobile 5G UC | Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/tmobileprepaid) |
-| **Tello Mobile** | Independent MVNO | T-Mobile 5G | Standard Lane | [Compare](https://cellularindex.com/carriers/tello) |
-| **TextNow Wireless** | Independent MVNO | T-Mobile 5G / LTE | Standard Lane | [Compare](https://cellularindex.com/carriers/textnow) |
-| **Ting Mobile** | Independent MVNO | T-Mobile 5G / LTE | Unstated / Standard | [Compare](https://cellularindex.com/carriers/ting) |
-| **Total Wireless** | Wholly Owned by Verizon | Verizon 5G UWB | Express Lane, Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/totalwireless) |
-| **Tracfone Wireless** | Wholly Owned by Verizon | Verizon 5G | Standard Lane | [Compare](https://cellularindex.com/carriers/tracfone) |
-| **Twigby Mobile** | Independent MVNO | Verizon 5G / LTE | Unstated / Standard | [Compare](https://cellularindex.com/carriers/twigby) |
-| **Ultra Mobile** | Wholly Owned by T-Mobile | T-Mobile 5G / 5G UC | Standard Lane | [Compare](https://cellularindex.com/carriers/ultramobile) |
-| **US Mobile** | Independent MVNO | Multi-Network (VZW / ATT / TMO) | Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/usmobile) |
-| **Verizon Prepaid** | Facilities-Based MNO (Direct) | Verizon 5G UWB | Priority & Standard, Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/verizonprepaid) |
-| **Verizon Wireless** | Facilities-Based MNO (Direct) | Verizon 5G UWB | Express Lane, Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/verizon) |
-| **Visible by Verizon** | Wholly Owned by Verizon | Verizon 5G UWB | Priority & Standard, Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/visible) |
-| **Xfinity Mobile** | Comcast (Cable MVNO) | Verizon 5G UWB | Express Lane, Priority Lane | [Compare](https://cellularindex.com/carriers/xfinity) |
+| Carrier | Ownership / Parent | Host Network | FCC Form 499 Filing (Legal Entity) | Observed Priority Tiers | Live Plans |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **AirVoice Wireless** | Independent MVNO | AT&T 5G / LTE | [`828760`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=828760) (AirVoice Wireless, LLC) | Standard Lane | [Compare](https://cellularindex.com/carriers/airvoice) |
+| **Appalachian Wireless** | Regional Facilities-Based MNO | Appalachian 5G / LRA | [`802104`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=802104) (East Kentucky Network, LLC) | Economy Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/appalachian) |
+| **AT&T Prepaid** | Facilities-Based MNO (Direct) | AT&T 5G / 5G+ | [`806172`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=806172) (AT&T Enterprises, LLC) | Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/attprepaid) |
+| **AT&T Wireless** | Facilities-Based MNO (Direct) | AT&T 5G+ | [`806172`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=806172) (AT&T Enterprises, LLC) | Express Lane, Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/att) |
+| **Boost Mobile** | EchoStar (Hybrid MNO / MVNO) | Hybrid MNO (AT&T / T-Mobile) | [`833645`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=833645) (DISH Wireless L.L.C.) | Standard Lane | [Compare](https://cellularindex.com/carriers/boost) |
+| **C Spire** | Regional Facilities-Based MNO | C Spire 5G / Roaming | [`822022`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822022) (Cellular South Licenses, LLC) | Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/cspire) |
+| **C Spire Prepaid** | Regional Facilities-Based MNO | C Spire 5G Native + Roaming | [`822022`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822022) (Cellular South Licenses, LLC) | UNL | [Compare](https://cellularindex.com/carriers/cspireprepaid) |
+| **Consumer Cellular** | Independent MVNO | AT&T 5G / LTE | [`824854`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=824854) (Consumer Cellular, Inc.) | Standard Lane | [Compare](https://cellularindex.com/carriers/consumercellular) |
+| **Cricket Wireless** | Wholly Owned by AT&T | AT&T 5G / 5G+ | [`806172`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=806172) (AT&T Enterprises, LLC) | Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/cricket) |
+| **Gen Mobile** | Independent MVNO | T-Mobile 5G / LTE | [`832459`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=832459) (Gen Mobile, Inc.) | Unstated / Standard | [Compare](https://cellularindex.com/carriers/genmobile) |
+| **Google Fi Wireless** | Google (Independent MVNO) | T-Mobile 5G UC | [`830853`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=830853) (Google North America Inc.) | Priority Lane | [Compare](https://cellularindex.com/carriers/googlefi) |
+| **H2O Wireless** | Independent MVNO | AT&T 5G / 5G+ | [`828716`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=828716) (Puretalk Holdings, LLC) | Unstated / Standard | [Compare](https://cellularindex.com/carriers/h2owireless) |
+| **Helium Mobile** | Independent MVNO | T-Mobile 5G / LTE | [`836037`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=836037) (Nova Labs, Inc.) | Standard Lane | [Compare](https://cellularindex.com/carriers/helium) |
+| **Lyca Mobile** | Independent MVNO | T-Mobile 5G / LTE | [`829772`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=829772) (Lycamobile USA Inc.) | Standard Lane | [Compare](https://cellularindex.com/carriers/lycamobile) |
+| **Metro by T-Mobile** | Wholly Owned by T-Mobile | T-Mobile 5G UC | [`822060`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822060) (T-Mobile USA, Inc.) | Standard Lane | [Compare](https://cellularindex.com/carriers/metro) |
+| **Mint Mobile** | Wholly Owned by T-Mobile | T-Mobile 5G UC | [`833246`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=833246) (Mint Mobile, LLC) | Standard Lane | [Compare](https://cellularindex.com/carriers/mint) |
+| **MobileX** | Independent MVNO | Verizon 5G / 5G UWB | [`834880`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=834880) (Mobile X Global, Inc.) | Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/mobilex) |
+| **Optimum Mobile** | Altice USA (Cable MVNO) | T-Mobile 5G | [`832842`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=832842) (CSC Wireless, LLC) | Standard Lane | [Compare](https://cellularindex.com/carriers/optimum) |
+| **PureTalk** | Independent MVNO | AT&T 5G / 5G+ | [`828716`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=828716) (Puretalk Holdings, LLC) | Standard Lane | [Compare](https://cellularindex.com/carriers/puretalk) |
+| **Red Pocket Mobile** | Independent MVNO | Multi-Network (VZW / ATT / TMO) | [`828261`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=828261) (Red Pocket Inc.) | Standard Lane | [Compare](https://cellularindex.com/carriers/redpocket) |
+| **Simple Mobile** | Wholly Owned by Verizon | Verizon 5G UWB | [`822144`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822144) (VERIZON VALUE, INC.) | Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/simplemobile) |
+| **Spectrum Mobile** | Charter Communications (Cable MVNO) | Verizon 5G UWB | [`832346`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=832346) (Charter Communications Operating, LLC (Parent)) | Express Lane, Priority Lane | [Compare](https://cellularindex.com/carriers/spectrum) |
+| **Straight Talk Wireless** | Wholly Owned by Verizon | Verizon 5G UWB | [`822144`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822144) (VERIZON VALUE, INC.) | Express Lane, Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/straighttalk) |
+| **T-Mobile** | Facilities-Based MNO (Direct) | T-Mobile 5G UC | [`822060`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822060) (T-Mobile USA, Inc.) | Express Lane (Uncapped), Priority Lane (50GB) | [Compare](https://cellularindex.com/carriers/tmobile) |
+| **T-Mobile Prepaid** | Facilities-Based MNO (Direct) | T-Mobile 5G UC | [`822060`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822060) (T-Mobile USA, Inc.) | Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/tmobileprepaid) |
+| **Tello Mobile** | Independent MVNO | T-Mobile 5G | [`830873`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=830873) (Tello, LLC) | Standard Lane | [Compare](https://cellularindex.com/carriers/tello) |
+| **TextNow Wireless** | Independent MVNO | T-Mobile 5G / LTE | [`830109`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=830109) (Enflick, Inc.) | Standard Lane | [Compare](https://cellularindex.com/carriers/textnow) |
+| **Ting Mobile** | Independent MVNO | T-Mobile 5G / LTE | [`828953`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=828953) (Ting, Inc.) | Unstated / Standard | [Compare](https://cellularindex.com/carriers/ting) |
+| **Total Wireless** | Wholly Owned by Verizon | Verizon 5G UWB | [`822144`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822144) (VERIZON VALUE, INC.) | Express Lane, Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/totalwireless) |
+| **Tracfone Wireless** | Wholly Owned by Verizon | Verizon 5G | [`822144`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822144) (VERIZON VALUE, INC.) | Standard Lane | [Compare](https://cellularindex.com/carriers/tracfone) |
+| **Twigby Mobile** | Independent MVNO | Verizon 5G / LTE | [`833085`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=833085) (STX Group, LLC) | Unstated / Standard | [Compare](https://cellularindex.com/carriers/twigby) |
+| **Ultra Mobile** | Wholly Owned by T-Mobile | T-Mobile 5G / 5G UC | [`829369`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=829369) (UVNV, LLC) | Standard Lane | [Compare](https://cellularindex.com/carriers/ultramobile) |
+| **US Mobile** | Independent MVNO | Multi-Network (VZW / ATT / TMO) | [`830431`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=830431) (US Mobile, Inc.) | Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/usmobile) |
+| **Verizon Prepaid** | Facilities-Based MNO (Direct) | Verizon 5G UWB | [`803807`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=803807) (Verizon Wireless fka Cellco Partnership) | Priority & Standard, Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/verizonprepaid) |
+| **Verizon Wireless** | Facilities-Based MNO (Direct) | Verizon 5G UWB | [`803807`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=803807) (Verizon Wireless fka Cellco Partnership) | Express Lane, Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/verizon) |
+| **Visible by Verizon** | Wholly Owned by Verizon | Verizon 5G UWB | [`832850`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=832850) (Visible Service LLC) | Priority & Standard, Priority Lane, Standard Lane | [Compare](https://cellularindex.com/carriers/visible) |
+| **Xfinity Mobile** | Comcast (Cable MVNO) | Verizon 5G UWB | [`832043`](https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=832043) (Comcast OTR1, LLC) | Express Lane, Priority Lane | [Compare](https://cellularindex.com/carriers/xfinity) |
 
 ---
 
 ## Canada Carriers & MVNOs (20)
 
-| Carrier | Ownership / Parent | Host Network | Observed Priority / Speed Tiers | Live Plans |
+| Carrier | Ownership / Parent | Host Network | Observed Speed / Priority Tiers | Live Plans |
 | :--- | :--- | :--- | :--- | :--- |
 | **Bell Mobility** | Facilities-Based MNO (Direct) | Bell 5G+ (Up to 2 Gbps) | 5G Fast, 5G+ Express | [Compare](https://cellularindex.com/ca/carriers/bell) |
 | **Chatr Mobile** | Wholly Owned by Rogers | Rogers LTE | 4G Standard, Voice Only | [Compare](https://cellularindex.com/ca/carriers/chatr) |
