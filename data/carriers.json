@@ -3,8 +3,8 @@
   "license": "CC-BY-4.0",
   "last_updated": "2026-12-29",
   "counts": {
-    "us": 57,
-    "ca": 0,
+    "us": 37,
+    "ca": 20,
     "total": 57
   },
   "carriers": [
@@ -61,19 +61,6 @@
       "cellularindex_url": "https://cellularindex.com/carriers/att"
     },
     {
-      "id": "bell",
-      "name": "Bell Mobility",
-      "region": "US",
-      "category": "Postpaid MNO (CA)",
-      "host_network": "Bell 5G+ (Up to 2 Gbps)",
-      "priority_tiers": [
-        "5G Fast",
-        "5G+ Express"
-      ],
-      "official_plans_url": "https://www.bell.ca/Mobility/Cell_phone_plans",
-      "cellularindex_url": "https://cellularindex.com"
-    },
-    {
       "id": "boost",
       "name": "Boost Mobile",
       "region": "US",
@@ -111,19 +98,6 @@
       "cellularindex_url": "https://cellularindex.com/carriers/cspireprepaid"
     },
     {
-      "id": "chatr",
-      "name": "Chatr Mobile",
-      "region": "US",
-      "category": "Rogers Value Prepaid (CA)",
-      "host_network": "Rogers 4G LTE",
-      "priority_tiers": [
-        "4G Standard",
-        "Voice Only"
-      ],
-      "official_plans_url": "https://www.chatrwireless.com/plans",
-      "cellularindex_url": "https://cellularindex.com"
-    },
-    {
       "id": "consumercellular",
       "name": "Consumer Cellular",
       "region": "US",
@@ -147,60 +121,6 @@
       ],
       "official_plans_url": "https://www.cricketwireless.com/plans/phone",
       "cellularindex_url": "https://cellularindex.com/carriers/cricket"
-    },
-    {
-      "id": "eastlink",
-      "name": "Eastlink Mobile",
-      "region": "US",
-      "category": "Regional MNO (Atlantic & ON)",
-      "host_network": "Eastlink 5G + Extended Coverage",
-      "priority_tiers": [
-        "5G Fast",
-        "Voice Only"
-      ],
-      "official_plans_url": "https://www.eastlink.ca/mobile/plans",
-      "cellularindex_url": "https://cellularindex.com"
-    },
-    {
-      "id": "fido",
-      "name": "Fido Solutions",
-      "region": "US",
-      "category": "Rogers Flanker Brand (CA)",
-      "host_network": "Rogers 5G & 4G LTE (Up to 1 Gbps)",
-      "priority_tiers": [
-        "4G Standard",
-        "5G Fast",
-        "Economy (3 Mbps)",
-        "Voice Only"
-      ],
-      "official_plans_url": "https://www.fido.ca/phones/bring-your-own-device",
-      "cellularindex_url": "https://cellularindex.com"
-    },
-    {
-      "id": "fizz",
-      "name": "Fizz Mobile",
-      "region": "US",
-      "category": "Digital Challenger (Quebecor)",
-      "host_network": "Fizz / Videotron / Freedom EXT",
-      "priority_tiers": [
-        "4G Standard",
-        "5G Fast",
-        "Voice Only"
-      ],
-      "official_plans_url": "https://fizz.ca/en/mobile",
-      "cellularindex_url": "https://cellularindex.com"
-    },
-    {
-      "id": "freedom",
-      "name": "Freedom Mobile",
-      "region": "US",
-      "category": "Hybrid MNO (CA)",
-      "host_network": "Freedom 5G+ & Nationwide",
-      "priority_tiers": [
-        "5G Fast"
-      ],
-      "official_plans_url": "https://shop.freedommobile.ca/en-CA/plans",
-      "cellularindex_url": "https://cellularindex.com"
     },
     {
       "id": "genmobile",
@@ -247,45 +167,6 @@
       "cellularindex_url": "https://cellularindex.com/carriers/helium"
     },
     {
-      "id": "ice",
-      "name": "ICE Wireless",
-      "region": "US",
-      "category": "Northern MNO (YT, NT, NU, Northern QC)",
-      "host_network": "ICE LTE + Extended",
-      "priority_tiers": [
-        "4G Standard"
-      ],
-      "official_plans_url": "https://www.icewireless.com/postpaid-plans",
-      "cellularindex_url": "https://cellularindex.com"
-    },
-    {
-      "id": "koodo",
-      "name": "Koodo Mobile",
-      "region": "US",
-      "category": "TELUS Flanker Brand (CA)",
-      "host_network": "TELUS 5G / 4G LTE",
-      "priority_tiers": [
-        "4G Standard",
-        "5G Fast",
-        "Economy (3 Mbps)",
-        "Voice Only"
-      ],
-      "official_plans_url": "https://www.koodomobile.com/en/shop/mobility/plans/bring-your-own-phone",
-      "cellularindex_url": "https://cellularindex.com"
-    },
-    {
-      "id": "luckymobile",
-      "name": "Lucky Mobile",
-      "region": "US",
-      "category": "Bell Value Prepaid (CA)",
-      "host_network": "Bell 4G LTE (Up to 150 Mbps)",
-      "priority_tiers": [
-        "4G Standard"
-      ],
-      "official_plans_url": "https://www.luckymobile.ca/shop/plans/prepaid",
-      "cellularindex_url": "https://cellularindex.com"
-    },
-    {
       "id": "lycamobile",
       "name": "Lyca Mobile",
       "region": "US",
@@ -296,18 +177,6 @@
       ],
       "official_plans_url": "https://www.lycamobile.us/en/plans/best-prepaid-phone-plans/",
       "cellularindex_url": "https://cellularindex.com/carriers/lycamobile"
-    },
-    {
-      "id": "lum",
-      "name": "Lüm Mobile",
-      "region": "US",
-      "category": "Digital Prepaid (SaskTel)",
-      "host_network": "SaskTel 5G + National Roaming",
-      "priority_tiers": [
-        "5G Fast"
-      ],
-      "official_plans_url": "https://lum.ca/plans",
-      "cellularindex_url": "https://cellularindex.com"
     },
     {
       "id": "metro",
@@ -347,18 +216,6 @@
       "cellularindex_url": "https://cellularindex.com/carriers/mobilex"
     },
     {
-      "id": "nonamemobile",
-      "name": "No Name Mobile",
-      "region": "US",
-      "category": "Ultra-Budget Prepaid (Bell Network)",
-      "host_network": "Bell LTE",
-      "priority_tiers": [
-        "4G Standard"
-      ],
-      "official_plans_url": "https://www.nonamemobile.ca/en/plans/",
-      "cellularindex_url": "https://cellularindex.com"
-    },
-    {
       "id": "optimum",
       "name": "Optimum Mobile",
       "region": "US",
@@ -369,44 +226,6 @@
       ],
       "official_plans_url": "https://www.optimum.com/mobile/plan",
       "cellularindex_url": "https://cellularindex.com/carriers/optimum"
-    },
-    {
-      "id": "pcmobile",
-      "name": "PC Mobile",
-      "region": "US",
-      "category": "Retail MVNO (Bell Network)",
-      "host_network": "Bell 5G",
-      "priority_tiers": [
-        "4G Standard",
-        "5G Fast"
-      ],
-      "official_plans_url": "https://www.pcmobile.ca/en/plans/",
-      "cellularindex_url": "https://cellularindex.com"
-    },
-    {
-      "id": "phonebox",
-      "name": "PhoneBox",
-      "region": "US",
-      "category": "Student / Newcomer MVNO (TELUS / Bell)",
-      "host_network": "TELUS / Bell 5G",
-      "priority_tiers": [
-        "5G Fast"
-      ],
-      "official_plans_url": "https://gophonebox.com/plans",
-      "cellularindex_url": "https://cellularindex.com"
-    },
-    {
-      "id": "publicmobile",
-      "name": "Public Mobile",
-      "region": "US",
-      "category": "TELUS Digital Brand (CA)",
-      "host_network": "TELUS 5G & 4G LTE",
-      "priority_tiers": [
-        "4G Standard",
-        "5G Fast"
-      ],
-      "official_plans_url": "https://www.publicmobile.ca/en/plans",
-      "cellularindex_url": "https://cellularindex.com"
     },
     {
       "id": "puretalk",
@@ -431,33 +250,6 @@
       ],
       "official_plans_url": "https://www.redpocket.com/plans",
       "cellularindex_url": "https://cellularindex.com/carriers/redpocket"
-    },
-    {
-      "id": "rogers",
-      "name": "Rogers Wireless",
-      "region": "US",
-      "category": "Postpaid MNO (CA)",
-      "host_network": "Rogers 5G+ (Up to 2 Gbps)",
-      "priority_tiers": [
-        "5G+ Express"
-      ],
-      "official_plans_url": "https://www.rogers.com/plans",
-      "cellularindex_url": "https://cellularindex.com"
-    },
-    {
-      "id": "sasktel",
-      "name": "SaskTel Wireless",
-      "region": "US",
-      "category": "Provincial Crown MNO (SK)",
-      "host_network": "SaskTel 5G+ & National Roaming",
-      "priority_tiers": [
-        "4G Standard",
-        "5G Fast",
-        "5G+ Express",
-        "Voice Only"
-      ],
-      "official_plans_url": "https://www.sasktel.com/store/browse/Personal/Wireless/Rate-plans/_/N-2777",
-      "cellularindex_url": "https://cellularindex.com"
     },
     {
       "id": "simplemobile",
@@ -526,20 +318,6 @@
       "cellularindex_url": "https://cellularindex.com/carriers/tmobileprepaid"
     },
     {
-      "id": "tbaytel",
-      "name": "Tbaytel Mobility",
-      "region": "US",
-      "category": "Regional MNO (Northern ON)",
-      "host_network": "Tbaytel 5G + Rogers",
-      "priority_tiers": [
-        "4G Standard",
-        "5G+ Express",
-        "Voice Only"
-      ],
-      "official_plans_url": "https://www.tbaytel.net/Shop/Mobility/Plans",
-      "cellularindex_url": "https://cellularindex.com"
-    },
-    {
       "id": "tello",
       "name": "Tello Mobile",
       "region": "US",
@@ -550,19 +328,6 @@
       ],
       "official_plans_url": "https://tello.com/buy/custom_plans",
       "cellularindex_url": "https://cellularindex.com/carriers/tello"
-    },
-    {
-      "id": "telus",
-      "name": "TELUS Mobility",
-      "region": "US",
-      "category": "Postpaid MNO (CA)",
-      "host_network": "TELUS 5G+ (Up to 2 Gbps)",
-      "priority_tiers": [
-        "5G+ Express",
-        "Voice Only"
-      ],
-      "official_plans_url": "https://www.telus.com/en/shop/mobility/plans/bring-your-own-device",
-      "cellularindex_url": "https://cellularindex.com"
     },
     {
       "id": "textnow",
@@ -676,33 +441,6 @@
       "cellularindex_url": "https://cellularindex.com/carriers/verizon"
     },
     {
-      "id": "videotron",
-      "name": "Videotron Mobile",
-      "region": "US",
-      "category": "Quebecor Regional MNO (CA)",
-      "host_network": "Videotron 5G+ & Partner Networks",
-      "priority_tiers": [
-        "5G+ Express",
-        "Voice Only"
-      ],
-      "official_plans_url": "https://www.videotron.com/en/mobile/cell-phone-plans",
-      "cellularindex_url": "https://cellularindex.com"
-    },
-    {
-      "id": "virginplus",
-      "name": "Virgin Plus",
-      "region": "US",
-      "category": "Bell Flanker Brand (CA)",
-      "host_network": "Bell 5G & 4G LTE (Up to 1 Gbps)",
-      "priority_tiers": [
-        "5G Fast",
-        "Economy (3 Mbps)",
-        "Voice Only"
-      ],
-      "official_plans_url": "https://www.virginplus.ca/en/plans/postpaid.html",
-      "cellularindex_url": "https://cellularindex.com"
-    },
-    {
       "id": "visible",
       "name": "Visible by Verizon",
       "region": "US",
@@ -728,6 +466,268 @@
       ],
       "official_plans_url": "https://www.xfinity.com/mobile/learn/plan",
       "cellularindex_url": "https://cellularindex.com/carriers/xfinity"
+    },
+    {
+      "id": "bell",
+      "name": "Bell Mobility",
+      "region": "CA",
+      "category": "Postpaid MNO (CA)",
+      "host_network": "Bell 5G+ (Up to 2 Gbps)",
+      "priority_tiers": [
+        "5G Fast",
+        "5G+ Express"
+      ],
+      "official_plans_url": "https://www.bell.ca/Mobility/Cell_phone_plans",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/bell"
+    },
+    {
+      "id": "chatr",
+      "name": "Chatr Mobile",
+      "region": "CA",
+      "category": "Rogers Value Prepaid (CA)",
+      "host_network": "Rogers 4G LTE",
+      "priority_tiers": [
+        "4G Standard",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.chatrwireless.com/plans",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/chatr"
+    },
+    {
+      "id": "eastlink",
+      "name": "Eastlink Mobile",
+      "region": "CA",
+      "category": "Regional MNO (Atlantic & ON)",
+      "host_network": "Eastlink 5G + Extended Coverage",
+      "priority_tiers": [
+        "5G Fast",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.eastlink.ca/mobile/plans",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/eastlink"
+    },
+    {
+      "id": "fido",
+      "name": "Fido Solutions",
+      "region": "CA",
+      "category": "Rogers Flanker Brand (CA)",
+      "host_network": "Rogers 5G & 4G LTE (Up to 1 Gbps)",
+      "priority_tiers": [
+        "4G Standard",
+        "5G Fast",
+        "Economy (3 Mbps)",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.fido.ca/phones/bring-your-own-device",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/fido"
+    },
+    {
+      "id": "fizz",
+      "name": "Fizz Mobile",
+      "region": "CA",
+      "category": "Digital Challenger (Quebecor)",
+      "host_network": "Fizz / Videotron / Freedom EXT",
+      "priority_tiers": [
+        "4G Standard",
+        "5G Fast",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://fizz.ca/en/mobile",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/fizz"
+    },
+    {
+      "id": "freedom",
+      "name": "Freedom Mobile",
+      "region": "CA",
+      "category": "Hybrid MNO (CA)",
+      "host_network": "Freedom 5G+ & Nationwide",
+      "priority_tiers": [
+        "5G Fast"
+      ],
+      "official_plans_url": "https://shop.freedommobile.ca/en-CA/plans",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/freedom"
+    },
+    {
+      "id": "ice",
+      "name": "ICE Wireless",
+      "region": "CA",
+      "category": "Northern MNO (YT, NT, NU, Northern QC)",
+      "host_network": "ICE LTE + Extended",
+      "priority_tiers": [
+        "4G Standard"
+      ],
+      "official_plans_url": "https://www.icewireless.com/postpaid-plans",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/ice"
+    },
+    {
+      "id": "koodo",
+      "name": "Koodo Mobile",
+      "region": "CA",
+      "category": "TELUS Flanker Brand (CA)",
+      "host_network": "TELUS 5G / 4G LTE",
+      "priority_tiers": [
+        "4G Standard",
+        "5G Fast",
+        "Economy (3 Mbps)",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.koodomobile.com/en/shop/mobility/plans/bring-your-own-phone",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/koodo"
+    },
+    {
+      "id": "luckymobile",
+      "name": "Lucky Mobile",
+      "region": "CA",
+      "category": "Bell Value Prepaid (CA)",
+      "host_network": "Bell 4G LTE (Up to 150 Mbps)",
+      "priority_tiers": [
+        "4G Standard"
+      ],
+      "official_plans_url": "https://www.luckymobile.ca/shop/plans/prepaid",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/luckymobile"
+    },
+    {
+      "id": "lum",
+      "name": "Lüm Mobile",
+      "region": "CA",
+      "category": "Digital Prepaid (SaskTel)",
+      "host_network": "SaskTel 5G + National Roaming",
+      "priority_tiers": [
+        "5G Fast"
+      ],
+      "official_plans_url": "https://lum.ca/plans",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/lum"
+    },
+    {
+      "id": "nonamemobile",
+      "name": "No Name Mobile",
+      "region": "CA",
+      "category": "Ultra-Budget Prepaid (Bell Network)",
+      "host_network": "Bell LTE",
+      "priority_tiers": [
+        "4G Standard"
+      ],
+      "official_plans_url": "https://www.nonamemobile.ca/en/plans/",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/nonamemobile"
+    },
+    {
+      "id": "pcmobile",
+      "name": "PC Mobile",
+      "region": "CA",
+      "category": "Retail MVNO (Bell Network)",
+      "host_network": "Bell 5G",
+      "priority_tiers": [
+        "4G Standard",
+        "5G Fast"
+      ],
+      "official_plans_url": "https://www.pcmobile.ca/en/plans/",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/pcmobile"
+    },
+    {
+      "id": "phonebox",
+      "name": "PhoneBox",
+      "region": "CA",
+      "category": "Student / Newcomer MVNO (TELUS / Bell)",
+      "host_network": "TELUS / Bell 5G",
+      "priority_tiers": [
+        "5G Fast"
+      ],
+      "official_plans_url": "https://gophonebox.com/plans",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/phonebox"
+    },
+    {
+      "id": "publicmobile",
+      "name": "Public Mobile",
+      "region": "CA",
+      "category": "TELUS Digital Brand (CA)",
+      "host_network": "TELUS 5G & 4G LTE",
+      "priority_tiers": [
+        "4G Standard",
+        "5G Fast"
+      ],
+      "official_plans_url": "https://www.publicmobile.ca/en/plans",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/publicmobile"
+    },
+    {
+      "id": "rogers",
+      "name": "Rogers Wireless",
+      "region": "CA",
+      "category": "Postpaid MNO (CA)",
+      "host_network": "Rogers 5G+ (Up to 2 Gbps)",
+      "priority_tiers": [
+        "5G+ Express"
+      ],
+      "official_plans_url": "https://www.rogers.com/plans",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/rogers"
+    },
+    {
+      "id": "sasktel",
+      "name": "SaskTel Wireless",
+      "region": "CA",
+      "category": "Provincial Crown MNO (SK)",
+      "host_network": "SaskTel 5G+ & National Roaming",
+      "priority_tiers": [
+        "4G Standard",
+        "5G Fast",
+        "5G+ Express",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.sasktel.com/store/browse/Personal/Wireless/Rate-plans/_/N-2777",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/sasktel"
+    },
+    {
+      "id": "tbaytel",
+      "name": "Tbaytel Mobility",
+      "region": "CA",
+      "category": "Regional MNO (Northern ON)",
+      "host_network": "Tbaytel 5G + Rogers",
+      "priority_tiers": [
+        "4G Standard",
+        "5G+ Express",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.tbaytel.net/Shop/Mobility/Plans",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/tbaytel"
+    },
+    {
+      "id": "telus",
+      "name": "TELUS Mobility",
+      "region": "CA",
+      "category": "Postpaid MNO (CA)",
+      "host_network": "TELUS 5G+ (Up to 2 Gbps)",
+      "priority_tiers": [
+        "5G+ Express",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.telus.com/en/shop/mobility/plans/bring-your-own-device",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/telus"
+    },
+    {
+      "id": "videotron",
+      "name": "Videotron Mobile",
+      "region": "CA",
+      "category": "Quebecor Regional MNO (CA)",
+      "host_network": "Videotron 5G+ & Partner Networks",
+      "priority_tiers": [
+        "5G+ Express",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.videotron.com/en/mobile/cell-phone-plans",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/videotron"
+    },
+    {
+      "id": "virginplus",
+      "name": "Virgin Plus",
+      "region": "CA",
+      "category": "Bell Flanker Brand (CA)",
+      "host_network": "Bell 5G & 4G LTE (Up to 1 Gbps)",
+      "priority_tiers": [
+        "5G Fast",
+        "Economy (3 Mbps)",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.virginplus.ca/en/plans/postpaid.html",
+      "cellularindex_url": "https://cellularindex.com/ca/carriers/virginplus"
     }
   ]
 }
