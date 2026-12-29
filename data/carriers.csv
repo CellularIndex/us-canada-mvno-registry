@@ -3,46 +3,28 @@ airvoice,AirVoice Wireless,US,Independent Budget MVNO,AT&T 5G / LTE,Standard Lan
 appalachian,Appalachian Wireless,US,Regional MNO (Postpaid & Prepaid),Appalachian 5G / LRA,Economy Lane; Standard Lane,https://www.appalachianwireless.com/plans,https://cellularindex.com/carriers/appalachian
 attprepaid,AT&T Prepaid,US,Direct Carrier Brand,AT&T 5G / 5G+,Priority Lane; Standard Lane,https://www.att.com/prepaid/plans/,https://cellularindex.com/carriers/attprepaid
 att,AT&T Wireless,US,Postpaid MNO,AT&T 5G+,Express Lane; Priority Lane; Standard Lane,https://www.att.com/plans/wireless/,https://cellularindex.com/carriers/att
-bell,Bell Mobility,US,Postpaid MNO (CA),Bell 5G+ (Up to 2 Gbps),5G Fast; 5G+ Express,https://www.bell.ca/Mobility/Cell_phone_plans,https://cellularindex.com
 boost,Boost Mobile,US,Hybrid MNO / MVNO,Hybrid MNO (AT&T / T-Mobile),Standard Lane,https://www.boostmobile.com/plans,https://cellularindex.com/carriers/boost
 cspire,C Spire,US,Postpaid RNO,C Spire 5G / Roaming,Priority Lane; Standard Lane,https://www.cspire.com/web/wireless/plans,https://cellularindex.com/carriers/cspire
 cspireprepaid,C Spire Prepaid,US,Prepaid RNO,C Spire 5G Native + Roaming,UNL,https://www.cspire.com/buy/shop-and-learn/plans/prepaid,https://cellularindex.com/carriers/cspireprepaid
-chatr,Chatr Mobile,US,Rogers Value Prepaid (CA),Rogers 4G LTE,4G Standard; Voice Only,https://www.chatrwireless.com/plans,https://cellularindex.com
 consumercellular,Consumer Cellular,US,Senior-Focused Postpaid MVNO,AT&T 5G / LTE,Standard Lane,https://www.consumercellular.com/shopping/choose/plan,https://cellularindex.com/carriers/consumercellular
 cricket,Cricket Wireless,US,AT&T Prepaid MVNO,AT&T 5G / 5G+,Priority Lane; Standard Lane,https://www.cricketwireless.com/plans/phone,https://cellularindex.com/carriers/cricket
-eastlink,Eastlink Mobile,US,Regional MNO (Atlantic & ON),Eastlink 5G + Extended Coverage,5G Fast; Voice Only,https://www.eastlink.ca/mobile/plans,https://cellularindex.com
-fido,Fido Solutions,US,Rogers Flanker Brand (CA),Rogers 5G & 4G LTE (Up to 1 Gbps),4G Standard; 5G Fast; Economy (3 Mbps); Voice Only,https://www.fido.ca/phones/bring-your-own-device,https://cellularindex.com
-fizz,Fizz Mobile,US,Digital Challenger (Quebecor),Fizz / Videotron / Freedom EXT,4G Standard; 5G Fast; Voice Only,https://fizz.ca/en/mobile,https://cellularindex.com
-freedom,Freedom Mobile,US,Hybrid MNO (CA),Freedom 5G+ & Nationwide,5G Fast,https://shop.freedommobile.ca/en-CA/plans,https://cellularindex.com
 genmobile,Gen Mobile,US,Independent Budget MVNO,T-Mobile 5G / LTE,,https://www.genmobile.com/pages/plans,https://cellularindex.com/carriers/genmobile
 googlefi,Google Fi Wireless,US,Technology MVNO,T-Mobile 5G UC,Priority Lane,https://fi.google.com/about/plans?pli=1&hl=en-US,https://cellularindex.com/carriers/googlefi
 h2owireless,H2O Wireless,US,Independent Budget MVNO,AT&T 5G / 5G+,,https://www.h2owireless.com/plan/monthly,https://cellularindex.com/carriers/h2owireless
 helium,Helium Mobile,US,Decentralized & Digital MVNO,T-Mobile Native (5G/LTE) + Helium CBRS,Standard Lane,https://heliummobile.com/,https://cellularindex.com/carriers/helium
-ice,ICE Wireless,US,"Northern MNO (YT, NT, NU, Northern QC)",ICE LTE + Extended,4G Standard,https://www.icewireless.com/postpaid-plans,https://cellularindex.com
-koodo,Koodo Mobile,US,TELUS Flanker Brand (CA),TELUS 5G / 4G LTE,4G Standard; 5G Fast; Economy (3 Mbps); Voice Only,https://www.koodomobile.com/en/shop/mobility/plans/bring-your-own-phone,https://cellularindex.com
-luckymobile,Lucky Mobile,US,Bell Value Prepaid (CA),Bell 4G LTE (Up to 150 Mbps),4G Standard,https://www.luckymobile.ca/shop/plans/prepaid,https://cellularindex.com
 lycamobile,Lyca Mobile,US,Prepaid MVNO,T-Mobile 5G,Standard Lane,https://www.lycamobile.us/en/plans/best-prepaid-phone-plans/,https://cellularindex.com/carriers/lycamobile
-lum,Lüm Mobile,US,Digital Prepaid (SaskTel),SaskTel 5G + National Roaming,5G Fast,https://lum.ca/plans,https://cellularindex.com
 metro,Metro by T-Mobile,US,Prepaid MVNO,T-Mobile 5G UC,Standard Lane,https://www.metrobyt-mobile.com/phone-plans,https://cellularindex.com/carriers/metro
 mint,Mint Mobile,US,Prepaid MVNO,T-Mobile 5G UC,Standard Lane,https://www.mintmobile.com/plans/,https://cellularindex.com/carriers/mint
 mobilex,MobileX,US,Digital & Retail MVNO,Verizon 5G / 5G UWB,Priority Lane; Standard Lane,https://mymobilex.com/mobilex-plans/,https://cellularindex.com/carriers/mobilex
-nonamemobile,No Name Mobile,US,Ultra-Budget Prepaid (Bell Network),Bell LTE,4G Standard,https://www.nonamemobile.ca/en/plans/,https://cellularindex.com
 optimum,Optimum Mobile,US,Cable MVNO (Optimum Broadband Required),T-Mobile 5G,Standard Lane,https://www.optimum.com/mobile/plan,https://cellularindex.com/carriers/optimum
-pcmobile,PC Mobile,US,Retail MVNO (Bell Network),Bell 5G,4G Standard; 5G Fast,https://www.pcmobile.ca/en/plans/,https://cellularindex.com
-phonebox,PhoneBox,US,Student / Newcomer MVNO (TELUS / Bell),TELUS / Bell 5G,5G Fast,https://gophonebox.com/plans,https://cellularindex.com
-publicmobile,Public Mobile,US,TELUS Digital Brand (CA),TELUS 5G & 4G LTE,4G Standard; 5G Fast,https://www.publicmobile.ca/en/plans,https://cellularindex.com
 puretalk,PureTalk,US,Senior & Military AT&T MVNO,AT&T 5G / 5G+,Standard Lane,https://www.puretalk.com/cell-plans,https://cellularindex.com/carriers/puretalk
 redpocket,Red Pocket Mobile,US,Multi-Network Prepaid MVNO,Multi-Network (VZW / ATT / TMO),Standard Lane,https://www.redpocket.com/plans,https://cellularindex.com/carriers/redpocket
-rogers,Rogers Wireless,US,Postpaid MNO (CA),Rogers 5G+ (Up to 2 Gbps),5G+ Express,https://www.rogers.com/plans,https://cellularindex.com
-sasktel,SaskTel Wireless,US,Provincial Crown MNO (SK),SaskTel 5G+ & National Roaming,4G Standard; 5G Fast; 5G+ Express; Voice Only,https://www.sasktel.com/store/browse/Personal/Wireless/Rate-plans/_/N-2777,https://cellularindex.com
 simplemobile,Simple Mobile,US,Verizon Prepaid Flanker,Verizon 5G UWB,Priority Lane; Standard Lane,https://www.simplemobile.com/serviceplan,https://cellularindex.com/carriers/simplemobile
 spectrum,Spectrum Mobile,US,Cable MVNO (Spectrum Internet Required),Verizon 5G UWB,Express Lane; Priority Lane,https://www.spectrum.com/mobile/plans,https://cellularindex.com/carriers/spectrum
 straighttalk,Straight Talk Wireless,US,Prepaid MVNO / Retail Flanker,Verizon 5G UWB,Express Lane; Priority Lane; Standard Lane,https://www.straighttalk.com/all-plans,https://cellularindex.com/carriers/straighttalk
 tmobile,T-Mobile,US,Postpaid MNO,T-Mobile 5G UC,Express Lane (Uncapped); Priority Lane (50GB),https://www.t-mobile.com/cell-phone-plans,https://cellularindex.com/carriers/tmobile
 tmobileprepaid,T-Mobile Prepaid,US,Direct Carrier Brand,T-Mobile 5G UC,Priority Lane; Standard Lane,https://prepaid.t-mobile.com/prepaid-plans,https://cellularindex.com/carriers/tmobileprepaid
-tbaytel,Tbaytel Mobility,US,Regional MNO (Northern ON),Tbaytel 5G + Rogers,4G Standard; 5G+ Express; Voice Only,https://www.tbaytel.net/Shop/Mobility/Plans,https://cellularindex.com
 tello,Tello Mobile,US,Prepaid MVNO / Custom Plans,T-Mobile 5G,Standard Lane,https://tello.com/buy/custom_plans,https://cellularindex.com/carriers/tello
-telus,TELUS Mobility,US,Postpaid MNO (CA),TELUS 5G+ (Up to 2 Gbps),5G+ Express; Voice Only,https://www.telus.com/en/shop/mobility/plans/bring-your-own-device,https://cellularindex.com
 textnow,TextNow Wireless,US,Independent Digital MVNO,T-Mobile 5G,Standard Lane,https://www.textnow.com/wireless,https://cellularindex.com/carriers/textnow
 ting,Ting Mobile,US,Independent Budget MVNO,T-Mobile 5G / LTE,,https://tingmobile.com/plans,https://cellularindex.com/carriers/ting
 totalwireless,Total Wireless,US,Prepaid MVNO / Flanker,Verizon 5G UWB,Express Lane; Priority Lane; Standard Lane,https://www.totalwireless.com/m/plans/smartphone,https://cellularindex.com/carriers/totalwireless
@@ -52,7 +34,25 @@ ultramobile,Ultra Mobile,US,Multi-Month / Prepaid MVNO,T-Mobile 5G / 5G UC,Stand
 usmobile,US Mobile,US,Prepaid MVNO,Multi-Network (VZW / ATT / TMO),Priority Lane; Standard Lane,https://www.usmobile.com/plans,https://cellularindex.com/carriers/usmobile
 verizonprepaid,Verizon Prepaid,US,Direct MNO,Verizon 5G UWB,Priority & Standard; Priority Lane; Standard Lane,https://www.verizon.com/prepaid/plans/phone-plans/,https://cellularindex.com/carriers/verizonprepaid
 verizon,Verizon Wireless,US,Postpaid MNO,Verizon 5G UWB,Express Lane; Priority Lane; Standard Lane,https://www.verizon.com/plans/unlimited/,https://cellularindex.com/carriers/verizon
-videotron,Videotron Mobile,US,Quebecor Regional MNO (CA),Videotron 5G+ & Partner Networks,5G+ Express; Voice Only,https://www.videotron.com/en/mobile/cell-phone-plans,https://cellularindex.com
-virginplus,Virgin Plus,US,Bell Flanker Brand (CA),Bell 5G & 4G LTE (Up to 1 Gbps),5G Fast; Economy (3 Mbps); Voice Only,https://www.virginplus.ca/en/plans/postpaid.html,https://cellularindex.com
 visible,Visible by Verizon,US,Prepaid MVNO,Verizon 5G UWB,Priority & Standard; Priority Lane; Standard Lane,https://www.visible.com/m/plans,https://cellularindex.com/carriers/visible
 xfinity,Xfinity Mobile,US,Cable MVNO (Xfinity Internet Required),Verizon 5G UWB,Express Lane; Priority Lane,https://www.xfinity.com/mobile/learn/plan,https://cellularindex.com/carriers/xfinity
+bell,Bell Mobility,CA,Postpaid MNO (CA),Bell 5G+ (Up to 2 Gbps),5G Fast; 5G+ Express,https://www.bell.ca/Mobility/Cell_phone_plans,https://cellularindex.com/ca/carriers/bell
+chatr,Chatr Mobile,CA,Rogers Value Prepaid (CA),Rogers 4G LTE,4G Standard; Voice Only,https://www.chatrwireless.com/plans,https://cellularindex.com/ca/carriers/chatr
+eastlink,Eastlink Mobile,CA,Regional MNO (Atlantic & ON),Eastlink 5G + Extended Coverage,5G Fast; Voice Only,https://www.eastlink.ca/mobile/plans,https://cellularindex.com/ca/carriers/eastlink
+fido,Fido Solutions,CA,Rogers Flanker Brand (CA),Rogers 5G & 4G LTE (Up to 1 Gbps),4G Standard; 5G Fast; Economy (3 Mbps); Voice Only,https://www.fido.ca/phones/bring-your-own-device,https://cellularindex.com/ca/carriers/fido
+fizz,Fizz Mobile,CA,Digital Challenger (Quebecor),Fizz / Videotron / Freedom EXT,4G Standard; 5G Fast; Voice Only,https://fizz.ca/en/mobile,https://cellularindex.com/ca/carriers/fizz
+freedom,Freedom Mobile,CA,Hybrid MNO (CA),Freedom 5G+ & Nationwide,5G Fast,https://shop.freedommobile.ca/en-CA/plans,https://cellularindex.com/ca/carriers/freedom
+ice,ICE Wireless,CA,"Northern MNO (YT, NT, NU, Northern QC)",ICE LTE + Extended,4G Standard,https://www.icewireless.com/postpaid-plans,https://cellularindex.com/ca/carriers/ice
+koodo,Koodo Mobile,CA,TELUS Flanker Brand (CA),TELUS 5G / 4G LTE,4G Standard; 5G Fast; Economy (3 Mbps); Voice Only,https://www.koodomobile.com/en/shop/mobility/plans/bring-your-own-phone,https://cellularindex.com/ca/carriers/koodo
+luckymobile,Lucky Mobile,CA,Bell Value Prepaid (CA),Bell 4G LTE (Up to 150 Mbps),4G Standard,https://www.luckymobile.ca/shop/plans/prepaid,https://cellularindex.com/ca/carriers/luckymobile
+lum,Lüm Mobile,CA,Digital Prepaid (SaskTel),SaskTel 5G + National Roaming,5G Fast,https://lum.ca/plans,https://cellularindex.com/ca/carriers/lum
+nonamemobile,No Name Mobile,CA,Ultra-Budget Prepaid (Bell Network),Bell LTE,4G Standard,https://www.nonamemobile.ca/en/plans/,https://cellularindex.com/ca/carriers/nonamemobile
+pcmobile,PC Mobile,CA,Retail MVNO (Bell Network),Bell 5G,4G Standard; 5G Fast,https://www.pcmobile.ca/en/plans/,https://cellularindex.com/ca/carriers/pcmobile
+phonebox,PhoneBox,CA,Student / Newcomer MVNO (TELUS / Bell),TELUS / Bell 5G,5G Fast,https://gophonebox.com/plans,https://cellularindex.com/ca/carriers/phonebox
+publicmobile,Public Mobile,CA,TELUS Digital Brand (CA),TELUS 5G & 4G LTE,4G Standard; 5G Fast,https://www.publicmobile.ca/en/plans,https://cellularindex.com/ca/carriers/publicmobile
+rogers,Rogers Wireless,CA,Postpaid MNO (CA),Rogers 5G+ (Up to 2 Gbps),5G+ Express,https://www.rogers.com/plans,https://cellularindex.com/ca/carriers/rogers
+sasktel,SaskTel Wireless,CA,Provincial Crown MNO (SK),SaskTel 5G+ & National Roaming,4G Standard; 5G Fast; 5G+ Express; Voice Only,https://www.sasktel.com/store/browse/Personal/Wireless/Rate-plans/_/N-2777,https://cellularindex.com/ca/carriers/sasktel
+tbaytel,Tbaytel Mobility,CA,Regional MNO (Northern ON),Tbaytel 5G + Rogers,4G Standard; 5G+ Express; Voice Only,https://www.tbaytel.net/Shop/Mobility/Plans,https://cellularindex.com/ca/carriers/tbaytel
+telus,TELUS Mobility,CA,Postpaid MNO (CA),TELUS 5G+ (Up to 2 Gbps),5G+ Express; Voice Only,https://www.telus.com/en/shop/mobility/plans/bring-your-own-device,https://cellularindex.com/ca/carriers/telus
+videotron,Videotron Mobile,CA,Quebecor Regional MNO (CA),Videotron 5G+ & Partner Networks,5G+ Express; Voice Only,https://www.videotron.com/en/mobile/cell-phone-plans,https://cellularindex.com/ca/carriers/videotron
+virginplus,Virgin Plus,CA,Bell Flanker Brand (CA),Bell 5G & 4G LTE (Up to 1 Gbps),5G Fast; Economy (3 Mbps); Voice Only,https://www.virginplus.ca/en/plans/postpaid.html,https://cellularindex.com/ca/carriers/virginplus
