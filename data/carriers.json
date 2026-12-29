@@ -1,9 +1,11 @@
 {
   "source": "CellularIndex (https://cellularindex.com)",
+  "fcc_499_source": "USAC / FCC Form 499 Filer Database (apps.fcc.gov/cgb/form499/)",
   "license": "CC-BY-4.0",
   "last_updated": "2026-12-29",
   "counts": {
     "us": 37,
+    "us_with_fcc_499": 37,
     "ca": 20,
     "total": 57
   },
@@ -19,6 +21,10 @@
       "priority_tiers": [
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "828760",
+      "fcc_frn": "0019466515",
+      "legal_entity": "AirVoice Wireless, LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=828760",
       "official_plans_url": "https://airvoicewireless.com/plans",
       "cellularindex_url": "https://cellularindex.com/carriers/airvoice"
     },
@@ -34,6 +40,10 @@
         "Economy Lane",
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "802104",
+      "fcc_frn": "0004331120",
+      "legal_entity": "East Kentucky Network, LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=802104",
       "official_plans_url": "https://www.appalachianwireless.com/plans",
       "cellularindex_url": "https://cellularindex.com/carriers/appalachian"
     },
@@ -49,6 +59,10 @@
         "Priority Lane",
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "806172",
+      "fcc_frn": "0005937974",
+      "legal_entity": "AT&T Enterprises, LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=806172",
       "official_plans_url": "https://www.att.com/prepaid/plans/",
       "cellularindex_url": "https://cellularindex.com/carriers/attprepaid"
     },
@@ -65,6 +79,10 @@
         "Priority Lane",
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "806172",
+      "fcc_frn": "0005937974",
+      "legal_entity": "AT&T Enterprises, LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=806172",
       "official_plans_url": "https://www.att.com/plans/wireless/",
       "cellularindex_url": "https://cellularindex.com/carriers/att"
     },
@@ -79,6 +97,10 @@
       "priority_tiers": [
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "833645",
+      "fcc_frn": "0027852722",
+      "legal_entity": "DISH Wireless L.L.C.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=833645",
       "official_plans_url": "https://www.boostmobile.com/plans",
       "cellularindex_url": "https://cellularindex.com/carriers/boost"
     },
@@ -94,6 +116,10 @@
         "Priority Lane",
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "822022",
+      "fcc_frn": "0020434767",
+      "legal_entity": "Cellular South Licenses, LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822022",
       "official_plans_url": "https://www.cspire.com/web/wireless/plans",
       "cellularindex_url": "https://cellularindex.com/carriers/cspire"
     },
@@ -108,6 +134,10 @@
       "priority_tiers": [
         "UNL"
       ],
+      "fcc_499_filer_id": "822022",
+      "fcc_frn": "0020434767",
+      "legal_entity": "Cellular South Licenses, LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822022",
       "official_plans_url": "https://www.cspire.com/buy/shop-and-learn/plans/prepaid",
       "cellularindex_url": "https://cellularindex.com/carriers/cspireprepaid"
     },
@@ -122,6 +152,10 @@
       "priority_tiers": [
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "824854",
+      "fcc_frn": "0017078262",
+      "legal_entity": "Consumer Cellular, Inc.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=824854",
       "official_plans_url": "https://www.consumercellular.com/shopping/choose/plan",
       "cellularindex_url": "https://cellularindex.com/carriers/consumercellular"
     },
@@ -137,6 +171,10 @@
         "Priority Lane",
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "806172",
+      "fcc_frn": "0005937974",
+      "legal_entity": "AT&T Enterprises, LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=806172",
       "official_plans_url": "https://www.cricketwireless.com/plans/phone",
       "cellularindex_url": "https://cellularindex.com/carriers/cricket"
     },
@@ -149,6 +187,10 @@
       "category": "Independent Budget MVNO",
       "host_network": "T-Mobile 5G / LTE",
       "priority_tiers": [],
+      "fcc_499_filer_id": "832459",
+      "fcc_frn": "0027230424",
+      "legal_entity": "Gen Mobile, Inc.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=832459",
       "official_plans_url": "https://www.genmobile.com/pages/plans",
       "cellularindex_url": "https://cellularindex.com/carriers/genmobile"
     },
@@ -163,6 +205,10 @@
       "priority_tiers": [
         "Priority Lane"
       ],
+      "fcc_499_filer_id": "830853",
+      "fcc_frn": "0024413478",
+      "legal_entity": "Google North America Inc.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=830853",
       "official_plans_url": "https://fi.google.com/about/plans?pli=1&hl=en-US",
       "cellularindex_url": "https://cellularindex.com/carriers/googlefi"
     },
@@ -175,6 +221,10 @@
       "category": "Independent Budget MVNO",
       "host_network": "AT&T 5G / 5G+",
       "priority_tiers": [],
+      "fcc_499_filer_id": "828716",
+      "fcc_frn": "0020735312",
+      "legal_entity": "Puretalk Holdings, LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=828716",
       "official_plans_url": "https://www.h2owireless.com/plan/monthly",
       "cellularindex_url": "https://cellularindex.com/carriers/h2owireless"
     },
@@ -189,6 +239,10 @@
       "priority_tiers": [
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "836037",
+      "fcc_frn": "0024097289",
+      "legal_entity": "Nova Labs, Inc.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=836037",
       "official_plans_url": "https://heliummobile.com/",
       "cellularindex_url": "https://cellularindex.com/carriers/helium"
     },
@@ -203,6 +257,10 @@
       "priority_tiers": [
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "829772",
+      "fcc_frn": "0020863254",
+      "legal_entity": "Lycamobile USA Inc.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=829772",
       "official_plans_url": "https://www.lycamobile.us/en/plans/best-prepaid-phone-plans/",
       "cellularindex_url": "https://cellularindex.com/carriers/lycamobile"
     },
@@ -217,6 +275,10 @@
       "priority_tiers": [
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "822060",
+      "fcc_frn": "0006945950",
+      "legal_entity": "T-Mobile USA, Inc.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822060",
       "official_plans_url": "https://www.metrobyt-mobile.com/phone-plans",
       "cellularindex_url": "https://cellularindex.com/carriers/metro"
     },
@@ -231,6 +293,10 @@
       "priority_tiers": [
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "833246",
+      "fcc_frn": "0028706406",
+      "legal_entity": "Mint Mobile, LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=833246",
       "official_plans_url": "https://www.mintmobile.com/plans/",
       "cellularindex_url": "https://cellularindex.com/carriers/mint"
     },
@@ -246,6 +312,10 @@
         "Priority Lane",
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "834880",
+      "fcc_frn": "0031100126",
+      "legal_entity": "Mobile X Global, Inc.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=834880",
       "official_plans_url": "https://mymobilex.com/mobilex-plans/",
       "cellularindex_url": "https://cellularindex.com/carriers/mobilex"
     },
@@ -260,6 +330,10 @@
       "priority_tiers": [
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "832842",
+      "fcc_frn": "0027517473",
+      "legal_entity": "CSC Wireless, LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=832842",
       "official_plans_url": "https://www.optimum.com/mobile/plan",
       "cellularindex_url": "https://cellularindex.com/carriers/optimum"
     },
@@ -274,6 +348,10 @@
       "priority_tiers": [
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "828716",
+      "fcc_frn": "0020735312",
+      "legal_entity": "Puretalk Holdings, LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=828716",
       "official_plans_url": "https://www.puretalk.com/cell-plans",
       "cellularindex_url": "https://cellularindex.com/carriers/puretalk"
     },
@@ -288,6 +366,10 @@
       "priority_tiers": [
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "828261",
+      "fcc_frn": "0019102680",
+      "legal_entity": "Red Pocket Inc.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=828261",
       "official_plans_url": "https://www.redpocket.com/plans",
       "cellularindex_url": "https://cellularindex.com/carriers/redpocket"
     },
@@ -303,6 +385,10 @@
         "Priority Lane",
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "822144",
+      "fcc_frn": "0006855639",
+      "legal_entity": "VERIZON VALUE, INC.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822144",
       "official_plans_url": "https://www.simplemobile.com/serviceplan",
       "cellularindex_url": "https://cellularindex.com/carriers/simplemobile"
     },
@@ -318,6 +404,10 @@
         "Express Lane",
         "Priority Lane"
       ],
+      "fcc_499_filer_id": "832346",
+      "fcc_frn": "0002526580",
+      "legal_entity": "Charter Communications Operating, LLC (Parent)",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=832346",
       "official_plans_url": "https://www.spectrum.com/mobile/plans",
       "cellularindex_url": "https://cellularindex.com/carriers/spectrum"
     },
@@ -334,6 +424,10 @@
         "Priority Lane",
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "822144",
+      "fcc_frn": "0006855639",
+      "legal_entity": "VERIZON VALUE, INC.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822144",
       "official_plans_url": "https://www.straighttalk.com/all-plans",
       "cellularindex_url": "https://cellularindex.com/carriers/straighttalk"
     },
@@ -349,6 +443,10 @@
         "Express Lane (Uncapped)",
         "Priority Lane (50GB)"
       ],
+      "fcc_499_filer_id": "822060",
+      "fcc_frn": "0006945950",
+      "legal_entity": "T-Mobile USA, Inc.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822060",
       "official_plans_url": "https://www.t-mobile.com/cell-phone-plans",
       "cellularindex_url": "https://cellularindex.com/carriers/tmobile"
     },
@@ -364,6 +462,10 @@
         "Priority Lane",
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "822060",
+      "fcc_frn": "0006945950",
+      "legal_entity": "T-Mobile USA, Inc.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822060",
       "official_plans_url": "https://prepaid.t-mobile.com/prepaid-plans",
       "cellularindex_url": "https://cellularindex.com/carriers/tmobileprepaid"
     },
@@ -378,6 +480,10 @@
       "priority_tiers": [
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "830873",
+      "fcc_frn": "0024510646",
+      "legal_entity": "Tello, LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=830873",
       "official_plans_url": "https://tello.com/buy/custom_plans",
       "cellularindex_url": "https://cellularindex.com/carriers/tello"
     },
@@ -392,6 +498,10 @@
       "priority_tiers": [
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "830109",
+      "fcc_frn": "0023332364",
+      "legal_entity": "Enflick, Inc.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=830109",
       "official_plans_url": "https://www.textnow.com/wireless",
       "cellularindex_url": "https://cellularindex.com/carriers/textnow"
     },
@@ -404,6 +514,10 @@
       "category": "Independent Budget MVNO",
       "host_network": "T-Mobile 5G / LTE",
       "priority_tiers": [],
+      "fcc_499_filer_id": "828953",
+      "fcc_frn": "0020991493",
+      "legal_entity": "Ting, Inc.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=828953",
       "official_plans_url": "https://tingmobile.com/plans",
       "cellularindex_url": "https://cellularindex.com/carriers/ting"
     },
@@ -420,6 +534,10 @@
         "Priority Lane",
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "822144",
+      "fcc_frn": "0006855639",
+      "legal_entity": "VERIZON VALUE, INC.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822144",
       "official_plans_url": "https://www.totalwireless.com/m/plans/smartphone",
       "cellularindex_url": "https://cellularindex.com/carriers/totalwireless"
     },
@@ -434,6 +552,10 @@
       "priority_tiers": [
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "822144",
+      "fcc_frn": "0006855639",
+      "legal_entity": "VERIZON VALUE, INC.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=822144",
       "official_plans_url": "https://www.tracfone.com/products/plans-and-services/phone-service-plans.html",
       "cellularindex_url": "https://cellularindex.com/carriers/tracfone"
     },
@@ -446,6 +568,10 @@
       "category": "Independent Budget MVNO",
       "host_network": "Verizon 5G / LTE",
       "priority_tiers": [],
+      "fcc_499_filer_id": "833085",
+      "fcc_frn": "0028390268",
+      "legal_entity": "STX Group, LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=833085",
       "official_plans_url": "https://www.twigby.com/page/howitworks",
       "cellularindex_url": "https://cellularindex.com/carriers/twigby"
     },
@@ -460,6 +586,10 @@
       "priority_tiers": [
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "829369",
+      "fcc_frn": "0021822333",
+      "legal_entity": "UVNV, LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=829369",
       "official_plans_url": "https://www.ultramobile.com/plans/",
       "cellularindex_url": "https://cellularindex.com/carriers/ultramobile"
     },
@@ -475,6 +605,10 @@
         "Priority Lane",
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "830431",
+      "fcc_frn": "0023862485",
+      "legal_entity": "US Mobile, Inc.",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=830431",
       "official_plans_url": "https://www.usmobile.com/plans",
       "cellularindex_url": "https://cellularindex.com/carriers/usmobile"
     },
@@ -491,6 +625,10 @@
         "Priority Lane",
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "803807",
+      "fcc_frn": "0003290673",
+      "legal_entity": "Verizon Wireless fka Cellco Partnership",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=803807",
       "official_plans_url": "https://www.verizon.com/prepaid/plans/phone-plans/",
       "cellularindex_url": "https://cellularindex.com/carriers/verizonprepaid"
     },
@@ -507,6 +645,10 @@
         "Priority Lane",
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "803807",
+      "fcc_frn": "0003290673",
+      "legal_entity": "Verizon Wireless fka Cellco Partnership",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=803807",
       "official_plans_url": "https://www.verizon.com/plans/unlimited/",
       "cellularindex_url": "https://cellularindex.com/carriers/verizon"
     },
@@ -523,6 +665,10 @@
         "Priority Lane",
         "Standard Lane"
       ],
+      "fcc_499_filer_id": "832850",
+      "fcc_frn": "0026739722",
+      "legal_entity": "Visible Service LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=832850",
       "official_plans_url": "https://www.visible.com/m/plans",
       "cellularindex_url": "https://cellularindex.com/carriers/visible"
     },
@@ -538,6 +684,10 @@
         "Express Lane",
         "Priority Lane"
       ],
+      "fcc_499_filer_id": "832043",
+      "fcc_frn": "0025673260",
+      "legal_entity": "Comcast OTR1, LLC",
+      "fcc_499_url": "https://apps.fcc.gov/cgb/form499/499detail.cfm?FilerNum=832043",
       "official_plans_url": "https://www.xfinity.com/mobile/learn/plan",
       "cellularindex_url": "https://cellularindex.com/carriers/xfinity"
     },
@@ -553,6 +703,10 @@
         "5G Fast",
         "5G+ Express"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.bell.ca/Mobility/Cell_phone_plans",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/bell"
     },
@@ -568,6 +722,10 @@
         "4G Standard",
         "Voice Only"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.chatrwireless.com/plans",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/chatr"
     },
@@ -583,6 +741,10 @@
         "5G Fast",
         "Voice Only"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.eastlink.ca/mobile/plans",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/eastlink"
     },
@@ -600,6 +762,10 @@
         "Economy (3 Mbps)",
         "Voice Only"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.fido.ca/phones/bring-your-own-device",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/fido"
     },
@@ -616,6 +782,10 @@
         "5G Fast",
         "Voice Only"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://fizz.ca/en/mobile",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/fizz"
     },
@@ -630,6 +800,10 @@
       "priority_tiers": [
         "5G Fast"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://shop.freedommobile.ca/en-CA/plans",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/freedom"
     },
@@ -644,6 +818,10 @@
       "priority_tiers": [
         "4G Standard"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.icewireless.com/postpaid-plans",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/ice"
     },
@@ -661,6 +839,10 @@
         "Economy (3 Mbps)",
         "Voice Only"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.koodomobile.com/en/shop/mobility/plans/bring-your-own-phone",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/koodo"
     },
@@ -675,6 +857,10 @@
       "priority_tiers": [
         "4G Standard"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.luckymobile.ca/shop/plans/prepaid",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/luckymobile"
     },
@@ -689,6 +875,10 @@
       "priority_tiers": [
         "5G Fast"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://lum.ca/plans",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/lum"
     },
@@ -703,6 +893,10 @@
       "priority_tiers": [
         "4G Standard"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.nonamemobile.ca/en/plans/",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/nonamemobile"
     },
@@ -718,6 +912,10 @@
         "4G Standard",
         "5G Fast"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.pcmobile.ca/en/plans/",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/pcmobile"
     },
@@ -732,6 +930,10 @@
       "priority_tiers": [
         "5G Fast"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://gophonebox.com/plans",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/phonebox"
     },
@@ -747,6 +949,10 @@
         "4G Standard",
         "5G Fast"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.publicmobile.ca/en/plans",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/publicmobile"
     },
@@ -761,6 +967,10 @@
       "priority_tiers": [
         "5G+ Express"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.rogers.com/plans",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/rogers"
     },
@@ -778,6 +988,10 @@
         "5G+ Express",
         "Voice Only"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.sasktel.com/store/browse/Personal/Wireless/Rate-plans/_/N-2777",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/sasktel"
     },
@@ -794,6 +1008,10 @@
         "5G+ Express",
         "Voice Only"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.tbaytel.net/Shop/Mobility/Plans",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/tbaytel"
     },
@@ -809,6 +1027,10 @@
         "5G+ Express",
         "Voice Only"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.telus.com/en/shop/mobility/plans/bring-your-own-device",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/telus"
     },
@@ -824,6 +1046,10 @@
         "5G+ Express",
         "Voice Only"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.videotron.com/en/mobile/cell-phone-plans",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/videotron"
     },
@@ -840,6 +1066,10 @@
         "Economy (3 Mbps)",
         "Voice Only"
       ],
+      "fcc_499_filer_id": null,
+      "fcc_frn": null,
+      "legal_entity": null,
+      "fcc_499_url": null,
       "official_plans_url": "https://www.virginplus.ca/en/plans/postpaid.html",
       "cellularindex_url": "https://cellularindex.com/ca/carriers/virginplus"
     }
