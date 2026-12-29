@@ -1,0 +1,733 @@
+{
+  "source": "CellularIndex (https://cellularindex.com)",
+  "license": "CC-BY-4.0",
+  "last_updated": "2026-12-29",
+  "counts": {
+    "us": 57,
+    "ca": 0,
+    "total": 57
+  },
+  "carriers": [
+    {
+      "id": "airvoice",
+      "name": "AirVoice Wireless",
+      "region": "US",
+      "category": "Independent Budget MVNO",
+      "host_network": "AT&T 5G / LTE",
+      "priority_tiers": [
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://airvoicewireless.com/plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/airvoice"
+    },
+    {
+      "id": "appalachian",
+      "name": "Appalachian Wireless",
+      "region": "US",
+      "category": "Regional MNO (Postpaid & Prepaid)",
+      "host_network": "Appalachian 5G / LRA",
+      "priority_tiers": [
+        "Economy Lane",
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.appalachianwireless.com/plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/appalachian"
+    },
+    {
+      "id": "attprepaid",
+      "name": "AT&T Prepaid",
+      "region": "US",
+      "category": "Direct Carrier Brand",
+      "host_network": "AT&T 5G / 5G+",
+      "priority_tiers": [
+        "Priority Lane",
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.att.com/prepaid/plans/",
+      "cellularindex_url": "https://cellularindex.com/carriers/attprepaid"
+    },
+    {
+      "id": "att",
+      "name": "AT&T Wireless",
+      "region": "US",
+      "category": "Postpaid MNO",
+      "host_network": "AT&T 5G+",
+      "priority_tiers": [
+        "Express Lane",
+        "Priority Lane",
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.att.com/plans/wireless/",
+      "cellularindex_url": "https://cellularindex.com/carriers/att"
+    },
+    {
+      "id": "bell",
+      "name": "Bell Mobility",
+      "region": "US",
+      "category": "Postpaid MNO (CA)",
+      "host_network": "Bell 5G+ (Up to 2 Gbps)",
+      "priority_tiers": [
+        "5G Fast",
+        "5G+ Express"
+      ],
+      "official_plans_url": "https://www.bell.ca/Mobility/Cell_phone_plans",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "boost",
+      "name": "Boost Mobile",
+      "region": "US",
+      "category": "Hybrid MNO / MVNO",
+      "host_network": "Hybrid MNO (AT&T / T-Mobile)",
+      "priority_tiers": [
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.boostmobile.com/plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/boost"
+    },
+    {
+      "id": "cspire",
+      "name": "C Spire",
+      "region": "US",
+      "category": "Postpaid RNO",
+      "host_network": "C Spire 5G / Roaming",
+      "priority_tiers": [
+        "Priority Lane",
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.cspire.com/web/wireless/plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/cspire"
+    },
+    {
+      "id": "cspireprepaid",
+      "name": "C Spire Prepaid",
+      "region": "US",
+      "category": "Prepaid RNO",
+      "host_network": "C Spire 5G Native + Roaming",
+      "priority_tiers": [
+        "UNL"
+      ],
+      "official_plans_url": "https://www.cspire.com/buy/shop-and-learn/plans/prepaid",
+      "cellularindex_url": "https://cellularindex.com/carriers/cspireprepaid"
+    },
+    {
+      "id": "chatr",
+      "name": "Chatr Mobile",
+      "region": "US",
+      "category": "Rogers Value Prepaid (CA)",
+      "host_network": "Rogers 4G LTE",
+      "priority_tiers": [
+        "4G Standard",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.chatrwireless.com/plans",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "consumercellular",
+      "name": "Consumer Cellular",
+      "region": "US",
+      "category": "Senior-Focused Postpaid MVNO",
+      "host_network": "AT&T 5G / LTE",
+      "priority_tiers": [
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.consumercellular.com/shopping/choose/plan",
+      "cellularindex_url": "https://cellularindex.com/carriers/consumercellular"
+    },
+    {
+      "id": "cricket",
+      "name": "Cricket Wireless",
+      "region": "US",
+      "category": "AT&T Prepaid MVNO",
+      "host_network": "AT&T 5G / 5G+",
+      "priority_tiers": [
+        "Priority Lane",
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.cricketwireless.com/plans/phone",
+      "cellularindex_url": "https://cellularindex.com/carriers/cricket"
+    },
+    {
+      "id": "eastlink",
+      "name": "Eastlink Mobile",
+      "region": "US",
+      "category": "Regional MNO (Atlantic & ON)",
+      "host_network": "Eastlink 5G + Extended Coverage",
+      "priority_tiers": [
+        "5G Fast",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.eastlink.ca/mobile/plans",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "fido",
+      "name": "Fido Solutions",
+      "region": "US",
+      "category": "Rogers Flanker Brand (CA)",
+      "host_network": "Rogers 5G & 4G LTE (Up to 1 Gbps)",
+      "priority_tiers": [
+        "4G Standard",
+        "5G Fast",
+        "Economy (3 Mbps)",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.fido.ca/phones/bring-your-own-device",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "fizz",
+      "name": "Fizz Mobile",
+      "region": "US",
+      "category": "Digital Challenger (Quebecor)",
+      "host_network": "Fizz / Videotron / Freedom EXT",
+      "priority_tiers": [
+        "4G Standard",
+        "5G Fast",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://fizz.ca/en/mobile",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "freedom",
+      "name": "Freedom Mobile",
+      "region": "US",
+      "category": "Hybrid MNO (CA)",
+      "host_network": "Freedom 5G+ & Nationwide",
+      "priority_tiers": [
+        "5G Fast"
+      ],
+      "official_plans_url": "https://shop.freedommobile.ca/en-CA/plans",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "genmobile",
+      "name": "Gen Mobile",
+      "region": "US",
+      "category": "Independent Budget MVNO",
+      "host_network": "T-Mobile 5G / LTE",
+      "priority_tiers": [],
+      "official_plans_url": "https://www.genmobile.com/pages/plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/genmobile"
+    },
+    {
+      "id": "googlefi",
+      "name": "Google Fi Wireless",
+      "region": "US",
+      "category": "Technology MVNO",
+      "host_network": "T-Mobile 5G UC",
+      "priority_tiers": [
+        "Priority Lane"
+      ],
+      "official_plans_url": "https://fi.google.com/about/plans?pli=1&hl=en-US",
+      "cellularindex_url": "https://cellularindex.com/carriers/googlefi"
+    },
+    {
+      "id": "h2owireless",
+      "name": "H2O Wireless",
+      "region": "US",
+      "category": "Independent Budget MVNO",
+      "host_network": "AT&T 5G / 5G+",
+      "priority_tiers": [],
+      "official_plans_url": "https://www.h2owireless.com/plan/monthly",
+      "cellularindex_url": "https://cellularindex.com/carriers/h2owireless"
+    },
+    {
+      "id": "helium",
+      "name": "Helium Mobile",
+      "region": "US",
+      "category": "Decentralized & Digital MVNO",
+      "host_network": "T-Mobile Native (5G/LTE) + Helium CBRS",
+      "priority_tiers": [
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://heliummobile.com/",
+      "cellularindex_url": "https://cellularindex.com/carriers/helium"
+    },
+    {
+      "id": "ice",
+      "name": "ICE Wireless",
+      "region": "US",
+      "category": "Northern MNO (YT, NT, NU, Northern QC)",
+      "host_network": "ICE LTE + Extended",
+      "priority_tiers": [
+        "4G Standard"
+      ],
+      "official_plans_url": "https://www.icewireless.com/postpaid-plans",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "koodo",
+      "name": "Koodo Mobile",
+      "region": "US",
+      "category": "TELUS Flanker Brand (CA)",
+      "host_network": "TELUS 5G / 4G LTE",
+      "priority_tiers": [
+        "4G Standard",
+        "5G Fast",
+        "Economy (3 Mbps)",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.koodomobile.com/en/shop/mobility/plans/bring-your-own-phone",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "luckymobile",
+      "name": "Lucky Mobile",
+      "region": "US",
+      "category": "Bell Value Prepaid (CA)",
+      "host_network": "Bell 4G LTE (Up to 150 Mbps)",
+      "priority_tiers": [
+        "4G Standard"
+      ],
+      "official_plans_url": "https://www.luckymobile.ca/shop/plans/prepaid",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "lycamobile",
+      "name": "Lyca Mobile",
+      "region": "US",
+      "category": "Prepaid MVNO",
+      "host_network": "T-Mobile 5G",
+      "priority_tiers": [
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.lycamobile.us/en/plans/best-prepaid-phone-plans/",
+      "cellularindex_url": "https://cellularindex.com/carriers/lycamobile"
+    },
+    {
+      "id": "lum",
+      "name": "Lüm Mobile",
+      "region": "US",
+      "category": "Digital Prepaid (SaskTel)",
+      "host_network": "SaskTel 5G + National Roaming",
+      "priority_tiers": [
+        "5G Fast"
+      ],
+      "official_plans_url": "https://lum.ca/plans",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "metro",
+      "name": "Metro by T-Mobile",
+      "region": "US",
+      "category": "Prepaid MVNO",
+      "host_network": "T-Mobile 5G UC",
+      "priority_tiers": [
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.metrobyt-mobile.com/phone-plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/metro"
+    },
+    {
+      "id": "mint",
+      "name": "Mint Mobile",
+      "region": "US",
+      "category": "Prepaid MVNO",
+      "host_network": "T-Mobile 5G UC",
+      "priority_tiers": [
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.mintmobile.com/plans/",
+      "cellularindex_url": "https://cellularindex.com/carriers/mint"
+    },
+    {
+      "id": "mobilex",
+      "name": "MobileX",
+      "region": "US",
+      "category": "Digital & Retail MVNO",
+      "host_network": "Verizon 5G / 5G UWB",
+      "priority_tiers": [
+        "Priority Lane",
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://mymobilex.com/mobilex-plans/",
+      "cellularindex_url": "https://cellularindex.com/carriers/mobilex"
+    },
+    {
+      "id": "nonamemobile",
+      "name": "No Name Mobile",
+      "region": "US",
+      "category": "Ultra-Budget Prepaid (Bell Network)",
+      "host_network": "Bell LTE",
+      "priority_tiers": [
+        "4G Standard"
+      ],
+      "official_plans_url": "https://www.nonamemobile.ca/en/plans/",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "optimum",
+      "name": "Optimum Mobile",
+      "region": "US",
+      "category": "Cable MVNO (Optimum Broadband Required)",
+      "host_network": "T-Mobile 5G",
+      "priority_tiers": [
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.optimum.com/mobile/plan",
+      "cellularindex_url": "https://cellularindex.com/carriers/optimum"
+    },
+    {
+      "id": "pcmobile",
+      "name": "PC Mobile",
+      "region": "US",
+      "category": "Retail MVNO (Bell Network)",
+      "host_network": "Bell 5G",
+      "priority_tiers": [
+        "4G Standard",
+        "5G Fast"
+      ],
+      "official_plans_url": "https://www.pcmobile.ca/en/plans/",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "phonebox",
+      "name": "PhoneBox",
+      "region": "US",
+      "category": "Student / Newcomer MVNO (TELUS / Bell)",
+      "host_network": "TELUS / Bell 5G",
+      "priority_tiers": [
+        "5G Fast"
+      ],
+      "official_plans_url": "https://gophonebox.com/plans",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "publicmobile",
+      "name": "Public Mobile",
+      "region": "US",
+      "category": "TELUS Digital Brand (CA)",
+      "host_network": "TELUS 5G & 4G LTE",
+      "priority_tiers": [
+        "4G Standard",
+        "5G Fast"
+      ],
+      "official_plans_url": "https://www.publicmobile.ca/en/plans",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "puretalk",
+      "name": "PureTalk",
+      "region": "US",
+      "category": "Senior & Military AT&T MVNO",
+      "host_network": "AT&T 5G / 5G+",
+      "priority_tiers": [
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.puretalk.com/cell-plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/puretalk"
+    },
+    {
+      "id": "redpocket",
+      "name": "Red Pocket Mobile",
+      "region": "US",
+      "category": "Multi-Network Prepaid MVNO",
+      "host_network": "Multi-Network (VZW / ATT / TMO)",
+      "priority_tiers": [
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.redpocket.com/plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/redpocket"
+    },
+    {
+      "id": "rogers",
+      "name": "Rogers Wireless",
+      "region": "US",
+      "category": "Postpaid MNO (CA)",
+      "host_network": "Rogers 5G+ (Up to 2 Gbps)",
+      "priority_tiers": [
+        "5G+ Express"
+      ],
+      "official_plans_url": "https://www.rogers.com/plans",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "sasktel",
+      "name": "SaskTel Wireless",
+      "region": "US",
+      "category": "Provincial Crown MNO (SK)",
+      "host_network": "SaskTel 5G+ & National Roaming",
+      "priority_tiers": [
+        "4G Standard",
+        "5G Fast",
+        "5G+ Express",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.sasktel.com/store/browse/Personal/Wireless/Rate-plans/_/N-2777",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "simplemobile",
+      "name": "Simple Mobile",
+      "region": "US",
+      "category": "Verizon Prepaid Flanker",
+      "host_network": "Verizon 5G UWB",
+      "priority_tiers": [
+        "Priority Lane",
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.simplemobile.com/serviceplan",
+      "cellularindex_url": "https://cellularindex.com/carriers/simplemobile"
+    },
+    {
+      "id": "spectrum",
+      "name": "Spectrum Mobile",
+      "region": "US",
+      "category": "Cable MVNO (Spectrum Internet Required)",
+      "host_network": "Verizon 5G UWB",
+      "priority_tiers": [
+        "Express Lane",
+        "Priority Lane"
+      ],
+      "official_plans_url": "https://www.spectrum.com/mobile/plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/spectrum"
+    },
+    {
+      "id": "straighttalk",
+      "name": "Straight Talk Wireless",
+      "region": "US",
+      "category": "Prepaid MVNO / Retail Flanker",
+      "host_network": "Verizon 5G UWB",
+      "priority_tiers": [
+        "Express Lane",
+        "Priority Lane",
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.straighttalk.com/all-plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/straighttalk"
+    },
+    {
+      "id": "tmobile",
+      "name": "T-Mobile",
+      "region": "US",
+      "category": "Postpaid MNO",
+      "host_network": "T-Mobile 5G UC",
+      "priority_tiers": [
+        "Express Lane (Uncapped)",
+        "Priority Lane (50GB)"
+      ],
+      "official_plans_url": "https://www.t-mobile.com/cell-phone-plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/tmobile"
+    },
+    {
+      "id": "tmobileprepaid",
+      "name": "T-Mobile Prepaid",
+      "region": "US",
+      "category": "Direct Carrier Brand",
+      "host_network": "T-Mobile 5G UC",
+      "priority_tiers": [
+        "Priority Lane",
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://prepaid.t-mobile.com/prepaid-plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/tmobileprepaid"
+    },
+    {
+      "id": "tbaytel",
+      "name": "Tbaytel Mobility",
+      "region": "US",
+      "category": "Regional MNO (Northern ON)",
+      "host_network": "Tbaytel 5G + Rogers",
+      "priority_tiers": [
+        "4G Standard",
+        "5G+ Express",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.tbaytel.net/Shop/Mobility/Plans",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "tello",
+      "name": "Tello Mobile",
+      "region": "US",
+      "category": "Prepaid MVNO / Custom Plans",
+      "host_network": "T-Mobile 5G",
+      "priority_tiers": [
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://tello.com/buy/custom_plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/tello"
+    },
+    {
+      "id": "telus",
+      "name": "TELUS Mobility",
+      "region": "US",
+      "category": "Postpaid MNO (CA)",
+      "host_network": "TELUS 5G+ (Up to 2 Gbps)",
+      "priority_tiers": [
+        "5G+ Express",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.telus.com/en/shop/mobility/plans/bring-your-own-device",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "textnow",
+      "name": "TextNow Wireless",
+      "region": "US",
+      "category": "Independent Digital MVNO",
+      "host_network": "T-Mobile 5G",
+      "priority_tiers": [
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.textnow.com/wireless",
+      "cellularindex_url": "https://cellularindex.com/carriers/textnow"
+    },
+    {
+      "id": "ting",
+      "name": "Ting Mobile",
+      "region": "US",
+      "category": "Independent Budget MVNO",
+      "host_network": "T-Mobile 5G / LTE",
+      "priority_tiers": [],
+      "official_plans_url": "https://tingmobile.com/plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/ting"
+    },
+    {
+      "id": "totalwireless",
+      "name": "Total Wireless",
+      "region": "US",
+      "category": "Prepaid MVNO / Flanker",
+      "host_network": "Verizon 5G UWB",
+      "priority_tiers": [
+        "Express Lane",
+        "Priority Lane",
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.totalwireless.com/m/plans/smartphone",
+      "cellularindex_url": "https://cellularindex.com/carriers/totalwireless"
+    },
+    {
+      "id": "tracfone",
+      "name": "Tracfone Wireless",
+      "region": "US",
+      "category": "Direct Carrier Brand",
+      "host_network": "Verizon 5G",
+      "priority_tiers": [
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.tracfone.com/products/plans-and-services/phone-service-plans.html",
+      "cellularindex_url": "https://cellularindex.com/carriers/tracfone"
+    },
+    {
+      "id": "twigby",
+      "name": "Twigby Mobile",
+      "region": "US",
+      "category": "Independent Budget MVNO",
+      "host_network": "Verizon 5G / LTE",
+      "priority_tiers": [],
+      "official_plans_url": "https://www.twigby.com/page/howitworks",
+      "cellularindex_url": "https://cellularindex.com/carriers/twigby"
+    },
+    {
+      "id": "ultramobile",
+      "name": "Ultra Mobile",
+      "region": "US",
+      "category": "Multi-Month / Prepaid MVNO",
+      "host_network": "T-Mobile 5G / 5G UC",
+      "priority_tiers": [
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.ultramobile.com/plans/",
+      "cellularindex_url": "https://cellularindex.com/carriers/ultramobile"
+    },
+    {
+      "id": "usmobile",
+      "name": "US Mobile",
+      "region": "US",
+      "category": "Prepaid MVNO",
+      "host_network": "Multi-Network (VZW / ATT / TMO)",
+      "priority_tiers": [
+        "Priority Lane",
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.usmobile.com/plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/usmobile"
+    },
+    {
+      "id": "verizonprepaid",
+      "name": "Verizon Prepaid",
+      "region": "US",
+      "category": "Direct MNO",
+      "host_network": "Verizon 5G UWB",
+      "priority_tiers": [
+        "Priority & Standard",
+        "Priority Lane",
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.verizon.com/prepaid/plans/phone-plans/",
+      "cellularindex_url": "https://cellularindex.com/carriers/verizonprepaid"
+    },
+    {
+      "id": "verizon",
+      "name": "Verizon Wireless",
+      "region": "US",
+      "category": "Postpaid MNO",
+      "host_network": "Verizon 5G UWB",
+      "priority_tiers": [
+        "Express Lane",
+        "Priority Lane",
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.verizon.com/plans/unlimited/",
+      "cellularindex_url": "https://cellularindex.com/carriers/verizon"
+    },
+    {
+      "id": "videotron",
+      "name": "Videotron Mobile",
+      "region": "US",
+      "category": "Quebecor Regional MNO (CA)",
+      "host_network": "Videotron 5G+ & Partner Networks",
+      "priority_tiers": [
+        "5G+ Express",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.videotron.com/en/mobile/cell-phone-plans",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "virginplus",
+      "name": "Virgin Plus",
+      "region": "US",
+      "category": "Bell Flanker Brand (CA)",
+      "host_network": "Bell 5G & 4G LTE (Up to 1 Gbps)",
+      "priority_tiers": [
+        "5G Fast",
+        "Economy (3 Mbps)",
+        "Voice Only"
+      ],
+      "official_plans_url": "https://www.virginplus.ca/en/plans/postpaid.html",
+      "cellularindex_url": "https://cellularindex.com"
+    },
+    {
+      "id": "visible",
+      "name": "Visible by Verizon",
+      "region": "US",
+      "category": "Prepaid MVNO",
+      "host_network": "Verizon 5G UWB",
+      "priority_tiers": [
+        "Priority & Standard",
+        "Priority Lane",
+        "Standard Lane"
+      ],
+      "official_plans_url": "https://www.visible.com/m/plans",
+      "cellularindex_url": "https://cellularindex.com/carriers/visible"
+    },
+    {
+      "id": "xfinity",
+      "name": "Xfinity Mobile",
+      "region": "US",
+      "category": "Cable MVNO (Xfinity Internet Required)",
+      "host_network": "Verizon 5G UWB",
+      "priority_tiers": [
+        "Express Lane",
+        "Priority Lane"
+      ],
+      "official_plans_url": "https://www.xfinity.com/mobile/learn/plan",
+      "cellularindex_url": "https://cellularindex.com/carriers/xfinity"
+    }
+  ]
+}
